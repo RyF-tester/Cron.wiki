@@ -1,4 +1,5 @@
 `<?php
+
     error_reporting(0);
     include('Cron.php');//include class Cron
 
