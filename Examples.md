@@ -1,4 +1,5 @@
-`<?php
+`php
+<?php
 
     error_reporting(0);
     include('Cron.php');//include class Cron
@@ -9,4 +10,5 @@
     function my_func(){
         echo 123;
     }
-?>`
+?>
+`
